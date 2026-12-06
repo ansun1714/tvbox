@@ -1,7 +1,7 @@
 {
   "name": "亚洲性学点播接口（精选可靠）",
-  "update_time": "2026-12-05 05:50:33 UTC",
-  "vod_count": 63,
+  "update_time": "2026-12-06 05:36:32 UTC",
+  "vod_count": 64,
   "sites": [
     {
       "key": "ms4nii",
@@ -234,6 +234,18 @@
       "playerType": 1
     },
     {
+      "key": "4000",
+      "name": "4000",
+      "type": 0,
+      "api": "http://4000zy.com/inc/api.php",
+      "playUrl": "",
+      "categories": [],
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 1
+    },
+    {
       "key": "*乐播",
       "name": "*乐播",
       "type": 0,
@@ -456,18 +468,6 @@
       "playerType": 1
     },
     {
-      "key": "4000",
-      "name": "4000",
-      "type": 0,
-      "api": "http://4000zy.com/inc/api.php",
-      "playUrl": "",
-      "categories": [],
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 1
-    },
-    {
       "key": "大奶子资源",
       "name": "大奶子资源",
       "type": 1,
@@ -509,6 +509,17 @@
       "name": "辣椒",
       "type": 0,
       "api": "https://apilj.com/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 1
+    },
+    {
+      "key": "timizy",
+      "name": "甜蜜资源",
+      "type": 1,
+      "api": "https://timizy10.cc/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
