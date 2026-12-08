@@ -1,7 +1,7 @@
 {
   "name": "亚洲性学点播接口（精选可靠）",
-  "update_time": "2026-12-07 05:57:33 UTC",
-  "vod_count": 63,
+  "update_time": "2026-12-08 09:39:08 UTC",
+  "vod_count": 65,
   "sites": [
     {
       "key": "ms4nii",
@@ -356,6 +356,16 @@
       "playerType": 1
     },
     {
+      "key": "*CK资源",
+      "name": "*CK资源",
+      "type": 1,
+      "api": "http://www.feifei67.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "playerType": 1
+    },
+    {
       "key": "*花椒资源",
       "name": "*花椒资源",
       "type": 1,
@@ -688,6 +698,16 @@
       "name": "成人54",
       "type": 0,
       "api": "https://www.gdlsp.com/api/xml.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 1
+    },
+    {
+      "key": "api.apilyzy.com",
+      "name": "成人62",
+      "type": 1,
+      "api": "https://api.apilyzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
