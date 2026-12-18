@@ -1,7 +1,7 @@
 {
   "name": "亚洲性学点播接口（精选可靠）",
-  "update_time": "2026-12-17 04:30:03 UTC",
-  "vod_count": 62,
+  "update_time": "2026-12-18 03:47:35 UTC",
+  "vod_count": 59,
   "sites": [
     {
       "key": "ms4nii",
@@ -192,17 +192,6 @@
       "playerType": 1
     },
     {
-      "key": "老鸭1",
-      "name": "老鸭1",
-      "type": 1,
-      "api": "https://api.apilyzy.com/api.php/provide/vod/?ac=list",
-      "playUrl": "json:https://player.77lehuo.com/aliplayer/?url=",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "playerType": 1
-    },
-    {
       "key": "老鸭2",
       "name": "老鸭2",
       "type": 1,
@@ -390,16 +379,6 @@
       "name": "*JAV名优馆",
       "type": 0,
       "api": "http://mygzycj.com/api.php?ac=videolist",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "playerType": 1
-    },
-    {
-      "key": "*久草资源",
-      "name": "*久草资源",
-      "type": 0,
-      "api": "http://jcspcj8.com/api?ac=videolist",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
@@ -672,16 +651,6 @@
       "name": "成人54",
       "type": 0,
       "api": "https://www.gdlsp.com/api/xml.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 1
-    },
-    {
-      "key": "api.apilyzy.com",
-      "name": "成人62",
-      "type": 1,
-      "api": "https://api.apilyzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
