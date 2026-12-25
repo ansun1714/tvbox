@@ -1,7 +1,7 @@
 {
   "name": "亚洲性学点播接口（精选可靠）",
-  "update_time": "2026-12-24 04:43:57 UTC",
-  "vod_count": 69,
+  "update_time": "2026-12-25 04:27:37 UTC",
+  "vod_count": 68,
   "sites": [
     {
       "key": "ms4nii",
@@ -189,17 +189,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "playerType": 1
-    },
-    {
-      "key": "老鸭1",
-      "name": "老鸭1",
-      "type": 1,
-      "api": "https://api.apilyzy.com/api.php/provide/vod/?ac=list",
-      "playUrl": "json:https://player.77lehuo.com/aliplayer/?url=",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
       "playerType": 1
     },
     {
